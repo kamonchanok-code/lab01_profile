@@ -18,7 +18,7 @@ class _HomePageState extends State<HomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Lab L1 · 67101865'),
+        title: const Text('Lab L1 done · 67101865'),
       ),
       body: Center(
         child: Column(
